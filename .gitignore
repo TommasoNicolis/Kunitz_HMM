@@ -1,0 +1,21 @@
+venv/
+
+tmp/
+
+.idea/
+
+.DS_Store
+
+#Raw files
+data/rcsb_pdb_custom_report_20261112181029.csv
+data/structures/mmCif_files/
+data/sequences/kunitz_negatives.fasta
+data/sequences/kunitz_positives.fasta
+data/sequences/seed_all_seqs.fasta
+test/test_set.txt
+test/negative_kunitz.nomatch
+test/kunitz_negatives.ids
+# Word's reports
+report/Project_report.docx
+report/LB1_TN_report.docx
+

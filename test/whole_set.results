@@ -1,0 +1,17 @@
+Successfully loaded 576073 predictions.
+
+Threshold : 1e-05
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 575674 |  1  |
+Pred Pos | 4      | 394 |
+
+Metrics:
+Accuracy       0.999991
+Precision      0.997468
+Recall         0.989950
+Specificity    0.999998
+F1             0.993695
+MCC            0.993698
+dtype: float64

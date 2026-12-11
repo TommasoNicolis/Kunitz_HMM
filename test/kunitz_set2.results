@@ -1,0 +1,170 @@
+Successfully loaded 288036 predictions.
+
+Threshold : 0.1
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287818 |  19  |
+Pred Pos | 2      | 197 |
+
+Metrics:
+Accuracy       0.999927
+Precision      0.912037
+Recall         0.989950
+Specificity    0.999934
+F1             0.949398
+MCC            0.950160
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 0.01
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287831 |  6  |
+Pred Pos | 2      | 197 |
+
+Metrics:
+Accuracy       0.999972
+Precision      0.970443
+Recall         0.989950
+Specificity    0.999979
+F1             0.980100
+MCC            0.980134
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 0.001
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287834 |  3  |
+Pred Pos | 2      | 197 |
+
+Metrics:
+Accuracy       0.999983
+Precision      0.985000
+Recall         0.989950
+Specificity    0.999990
+F1             0.987469
+MCC            0.987463
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 0.0001
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287835 |  2  |
+Pred Pos | 2      | 197 |
+
+Metrics:
+Accuracy       0.999986
+Precision      0.989950
+Recall         0.989950
+Specificity    0.999993
+F1             0.989950
+MCC            0.989943
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 1e-05
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287836 |  1  |
+Pred Pos | 2      | 197 |
+
+Metrics:
+Accuracy       0.999990
+Precision      0.994949
+Recall         0.989950
+Specificity    0.999997
+F1             0.992443
+MCC            0.992441
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 1e-06
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287836 |  1  |
+Pred Pos | 3      | 196 |
+
+Metrics:
+Accuracy       0.999986
+Precision      0.994924
+Recall         0.984925
+Specificity    0.999997
+F1             0.989899
+MCC            0.989905
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 1e-07
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287837 |  0  |
+Pred Pos | 4      | 195 |
+
+Metrics:
+Accuracy       0.999986
+Precision      1.000000
+Recall         0.979899
+Specificity    1.000000
+F1             0.989848
+MCC            0.989892
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 1e-08
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287837 |  0  |
+Pred Pos | 4      | 195 |
+
+Metrics:
+Accuracy       0.999986
+Precision      1.000000
+Recall         0.979899
+Specificity    1.000000
+F1             0.989848
+MCC            0.989892
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 1e-09
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287837 |  0  |
+Pred Pos | 4      | 195 |
+
+Metrics:
+Accuracy       0.999986
+Precision      1.000000
+Recall         0.979899
+Specificity    1.000000
+F1             0.989848
+MCC            0.989892
+dtype: float64
+Successfully loaded 288036 predictions.
+
+Threshold : 1e-10
+
+        Real Neg  | Real Pos
+          ================
+Pred Neg | 287837 |  0  |
+Pred Pos | 8      | 191 |
+
+Metrics:
+Accuracy       0.999972
+Precision      1.000000
+Recall         0.959799
+Specificity    1.000000
+F1             0.979487
+MCC            0.979680
+dtype: float64
