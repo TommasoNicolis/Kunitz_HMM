@@ -1,5 +1,13 @@
 # Kunitz_HMM
-Project of Laboratory of Bioinformatics 1, creation of a profle HMM for identification of Kunitz domain
+Project of Laboratory of Bioinformatics 1, creation of a profle HMM for identification of Kunitz domain   
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![Conda](https://img.shields.io/badge/Environment-Conda-green?logo=anaconda)
+![HMMER](https://img.shields.io/badge/Tool-HMMER-orange)
+[![MMseqs2](https://img.shields.io/badge/MMseqs2-Sequence%20clustering-brown)](https://github.com/soedinglab/MMseqs2)
+[![MUSTANG](https://img.shields.io/badge/MUSTANG-Structural%20alignment-purple)](https://lcb.infotech.monash.edu.au/mustang)
+![University](https://img.shields.io/badge/University-Bologna-red)
+
 
 ## Repository Structure
 ```text
